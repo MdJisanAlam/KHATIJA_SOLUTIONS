@@ -1,0 +1,63 @@
+<link rel="stylesheet" href="carr.css">
+<link rel="stylesheet" href="ser.css">
+<section id="career">
+  <h2 class="title">We Are Hiring 🚀</h2>
+  <p class="subtitle">Build Your Future with Khatija IT & Business Solution</p>
+
+  <div class="career-container">
+
+    <div class="career-card">
+      <h3>💼 Available Jobs</h3>
+      <p>
+        Electrician, Mechanical, Civil, Plumber, Painter, Sweeper,<br>
+        Bakery, Driver, Guard, Accountant,<br>
+        Data Entry Operator, AC Technician,<br>
+        Store Keeper, Waiter, Hotel Worker
+      </p>
+    </div>
+
+    <div class="career-card">
+      <h3>🌍 Locations</h3>
+      <p>
+        India, Saudi Arabia, Dubai, Oman, Qatar,<br>
+        Kuwait, Azerbaijan, Iraq, UK, South Africa
+      </p>
+    </div>
+
+    <div class="career-card">
+      <h3>🎓 Qualification</h3>
+      <p>
+        10th / 12th Pass,<br>
+        Diploma / B.Tech
+      </p>
+    </div>
+
+  </div>
+
+  <!-- Apply Form -->
+  <div class="form-box">
+    <h3>Apply Now</h3>
+
+    <input type="text" placeholder="Your Name" required>
+    <input type="tel" placeholder="Phone Number" required>
+    <input type="text" placeholder="Job Role" required>
+
+    <button onclick="sendWhatsApp()">Apply via WhatsApp</button>
+  </div>
+</section>
+<script>
+function sendWhatsApp() {
+  let name = document.querySelector("input[placeholder='Your Name']").value;
+  let phone = document.querySelector("input[placeholder='Phone Number']").value;
+  let role = document.querySelector("input[placeholder='Job Role']").value;
+
+  let message = `Hello, I want to apply for job.%0A
+Name: ${name}%0A
+Phone: ${phone}%0A
+Job Role: ${role}`;
+
+  let whatsappURL = "https://wa.me/7324963813?text=" + message;
+
+  window.open(whatsappURL, "_blank");
+}
+</script>

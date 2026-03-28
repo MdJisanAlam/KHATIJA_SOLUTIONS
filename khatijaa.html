@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Khatija IT & Business Solution</title>
+
+  <style>
+
+  /* RESET */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+
+  body {
+    background: #0a0a23;
+    color: #fff;
+  }
+
+  /* NAVBAR */
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background: #000;
+  }
+
+  .logo {
+    color: #00d4ff;
+  }
+
+  nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+  }
+
+  nav ul li a {
+    color: #fff;
+    text-decoration: none;
+  }
+
+  #menu-btn {
+    display: none;
+    font-size: 25px;
+    cursor: pointer;
+  }
+
+  /* HERO */
+  .hero {
+    height: 90vh;
+    background: url("https://images.unsplash.com/photo-1519389950473-47ba0277781c") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 40px;
+  }
+
+  .btn {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #00d4ff;
+    color: #000;
+    text-decoration: none;
+    border-radius: 20px;
+    display: inline-block;
+  }
+
+  /* SERVICES */
+  .services {
+    padding: 50px;
+    text-align: center;
+  }
+
+  .service-box {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .card {
+    background: #111;
+    padding: 20px;
+    width: 220px;
+    border-radius: 10px;
+    transition: 0.4s;
+  }
+
+  .card:hover {
+    transform: scale(1.1) rotateY(10deg);
+  }
+
+  /* ABOUT */
+  .about {
+    padding: 50px;
+    background: #111;
+    text-align: center;
+  }
+
+  /* MOBILE */
+  @media (max-width: 768px) {
+    nav ul {
+      position: fixed;
+      top: 0;
+      right: -100%;
+      flex-direction: column;
+      background: #111;
+      width: 200px;
+      height: 100vh;
+      padding: 60px 20px;
+      transition: 0.3s;
+    }
+
+    nav ul.active {
+      right: 0;
+    }
+
+    #menu-btn {
+      display: block;
+    }
+  }
+
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+  <h2 class="logo">Khatija IT</h2>
+
+  <nav>
+    <ul id="navbar">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="career.html">Career</a></li>
+      <li><a href="admission.html">Admission</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="co-founder.html">Co-Founder</a></li>
+    </ul>
+  </nav>
+
+  <div id="menu-btn">☰</div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div>
+    <h1>Welcome to Khatija IT & Business Solution</h1>
+    <p>Your Trusted Partner in IT, Jobs & Education</p>
+    <a href="services.html" class="btn">Explore Services</a>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services">
+  <h2>Our Services</h2>
+
+  <div class="service-box">
+    <div class="card">🌐 Website Development</div>
+    <div class="card">📱 Mobile App</div>
+    <div class="card">🎨 Graphic Design</div>
+    <div class="card">🌍 Gulf Hiring</div>
+    <div class="card">🎓 Admission</div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about">
+  <h2>About Us</h2>
+  <p>
+    Khatija IT & Business Solution provides IT services, job opportunities,
+    and education support with trust and quality.
+  </p>
+</section>
+
+<!-- JS -->
+<script>
+  const menuBtn = document.getElementById("menu-btn");
+  const navbar = document.getElementById("navbar");
+
+  menuBtn.onclick = () => {
+    navbar.classList.toggle("active");
+  };
+</script>
+
+</body>
+</html>

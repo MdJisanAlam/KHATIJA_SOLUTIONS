@@ -1,0 +1,160 @@
+/* Section */
+#career {
+  padding: 80px 20px;
+  text-align: center;
+  color: #fff;
+  background: url("https://images.unsplash.com/photo-1512453979798-5ea266f8880c") no-repeat center/cover;
+  position: relative;
+}
+
+/* Dark overlay */
+#career::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+  z-index: 0;
+}
+
+#career * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Title */
+.title {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #00d4ff;
+  margin-bottom: 40px;
+}
+
+/* Container */
+.career-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  perspective: 1000px;
+}
+
+/* Cards */
+.career-card {
+  width: 300px;
+  padding: 25px;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+
+  transform-style: preserve-3d;
+  transition: all 0.5s ease;
+}
+
+/* 3D Hover */
+.career-card:hover {
+  transform: rotateY(10deg) rotateX(10deg) scale(1.05);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.8);
+}
+
+/* Button */
+.apply-btn {
+  margin-top: 40px;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 25px;
+  background: #00d4ff;
+  color: #000;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.apply-btn:hover {
+  background: #fff;
+  transform: scale(1.1);
+}
+
+/* Mobile */
+
+/* Form Box */
+.form-box {
+  margin-top: 50px;
+  background: rgba(255,255,255,0.1);
+  padding: 25px;
+  border-radius: 15px;
+  width: 300px;
+  margin-left: auto;
+  margin-right: auto;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* Inputs */
+.form-box input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+}
+
+/* Button */
+.form-box button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 20px;
+  background: #25D366;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form-box button:hover {
+  transform: scale(1.05);
+  background: #1ebe5d;
+}
+@media (max-width: 768px) {
+  #career {
+    padding: 60px 15px;
+    text-align: center;
+  }
+
+  .title {
+    font-size: 27px;
+  }
+
+  .subtitle {
+    font-size: 16px;
+    margin-bottom: 30px;
+  }
+
+  .career-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .career-card {
+    width: 95%;
+    padding: 20px;
+  }
+
+  .career-card h3 {
+    font-size: 18px;
+  }
+
+  .career-card p {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+}

@@ -1,0 +1,93 @@
+<link rel="stylesheet" href="co.css">
+
+<div class="container">
+
+    <!-- Left Section -->
+    <div class="card">
+        <img src="media/sam.jpeg" alt="mdsamroj.png">
+        <h1>Er. MD SAMROJ ALAM 
+
+        </h1>
+        <div class="subtitle">(Head Of Researcher & Senior Data Analyst) (HRM SOLUTION)</div>
+        <div class="degree">BTECH, CSE (IES COLLEGE)</div>
+
+        <div class="services-title">Services:</div>
+        <ul>
+            <li>Responsibilities & contribution</li>
+            <li>Hospitality Jobs</li>
+            <li>Human Resources Services</li>
+            <li>Business Development</li>
+            <li>We're Hiring For Multiple Positions.<br>
+            LOCATIONS: INDIA,SAUDI_ARBIA,DUBAI<BR>OMAN,QATAR,KUWAIT,USA,UK.</li>
+        </ul>
+          </section>
+
+        <div class="contact">
+            <strong>Phone:</strong> +91 9142293469 <br>
+            <strong>Email:</strong> <a href="#">mdsamroj32@gmail.com</a>
+        </div>
+    </div>
+    <!-- Center Section -->
+    <div class="card center">
+        <div class="button-group">
+           
+            <a href="#" class="btn btn-secondary" onclick="showForm()">KHATIJA IT & BUSINESS SOLUTIONS</a>
+
+        </div>
+        <img src="media/imageee.png" alt="Developer Illustration">
+        <div id= "topic" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" placeholder="Your Name" required>
+                </div>
+                <div  class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="your.email@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" placeholder="Your message here..."></textarea>
+                </div>
+<button class="btn btn-primary" onclick="sendMessage()">Send Message</button>
+            </div>
+    </div>
+    <!-- Right Section -->
+    <div class="card">
+        <img src="media/Er.mdjisan.png" alt="MD JISAN ALAM">
+        <h1>Er. MD JISAN ALAM</h1>
+        <div class="subtitle">(Website Developers & App Developers 🌐) (KITBS)</div>
+        <div class="degree">BTECH, CSE (BITS COLLEGE)</div>
+        
+
+        <div class="services-title">Services:</div>
+        <ul>
+            <li>Social Media Web & Dynamic Website</li>
+            <li>Business, Corporate Website</li>
+            <li>E-commerce Website</li>
+            <li>Educational Website</li>
+            <li>Landing Page</li>
+        </ul>
+        <div class="contact">
+            <strong>Phone:</strong> +91 7324963813 <br>
+            <strong>Email:</strong> <a href="#">kitbsolutions@gmail.com</a>
+        </div>
+    </div>
+
+</div>
+<script>
+function showForm() {
+    document.getElementById("contactForm").style.display = "block";
+}
+function sendMessage() {
+    const name = document.getElementById("name").value;
+    const email = document.getElementById("email").value;
+    const message = document.getElementById("message").value;
+
+    if (name && email && message) {
+        alert("Message sent successfully!");
+        // Here you can add code to actually send the message to a server or email
+    } else {
+        alert("Please fill in all fields.");
+    }
+}
+</script>

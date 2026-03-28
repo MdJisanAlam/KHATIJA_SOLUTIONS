@@ -1,0 +1,174 @@
+/* Section Background */
+#services {
+  padding: 80px 20px;
+  text-align: center;
+  background: url("https://images.unsplash.com/photo-1519389950473-47ba0277781c") no-repeat center/cover;
+  color: #fff;
+   position: relative;
+  min-height: 100vh;
+  width: 100%;
+}
+
+
+/* Overlay effect */
+#services::before {
+   content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.75); /* dark transparent */
+  z-index: 0;
+}
+
+/* Title */
+.title {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 18px;
+  margin-bottom: 40px;
+  color: #000a0c;
+  background-color: bisque;
+}
+
+/* Container */
+.service-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  perspective: 1000px;
+}
+
+/* Cards */
+.service-card {
+  width: 280px;
+  padding: 25px;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+
+  transform-style: preserve-3d;
+  transition: all 0.5s ease;
+}
+
+/* 3D Hover Effect */
+.service-card:hover {
+  transform: rotateY(10deg) rotateX(10deg) scale(1.05);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.8);
+}
+
+/* Text */
+.service-card h3 {
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+.service-card p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .service-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .service-card {
+    width: 90%;
+  }
+
+  .service-card:active {
+    transform: scale(0.95);
+  }
+}
+#services,
+#career {
+  min-height: 100vh;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+#services::before,
+#career::before {
+  background: rgba(0,0,0,0.75);
+}
+.service-container,
+.career-container {
+  padding-bottom: 50px;
+}
+#services * {
+  position: relative;
+  z-index: 1;
+}
+@media (max-width: 768px) {
+
+  /* SECTION */
+  #services {
+    padding: 50px 12px;
+    text-align: center;
+  }
+
+  /* TITLE */
+  .title {
+    font-size: 24px;
+    color: #fff;
+  }
+
+  .subtitle {
+    font-size: 15px;
+    margin-bottom: 25px;
+    background: none;
+    color: #00d4ff;
+  }
+
+  /* CONTAINER */
+  .service-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+  }
+
+  /* CARD (BOX STYLE CENTER 🔥) */
+  .service-card {
+    width: 100%;
+    max-width: 340px;
+    padding: 20px;
+
+    background: rgba(0,0,0,0.6); /* transparent black */
+    color: #fff;
+
+    border-radius: 15px;
+    text-align: center;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+  }
+
+  /* TEXT FIX */
+  .service-card h3 {
+    font-size: 19px;
+    margin-bottom: 10px;
+    color: #00d4ff;
+  }
+
+  .service-card p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #fff;
+  }
+
+}
+
+
+body {
+  font-size: 16px;
+}
+.service-card,
+.career-card {
+  text-align: center;
+}
